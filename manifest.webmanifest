@@ -1,0 +1,9 @@
+{
+  "name": "NOVA AI by Satish",
+  "short_name": "NOVA AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111019",
+  "theme_color": "#111019",
+  "description": "Study, timetable, exam planning and everyday life tools."
+}
